@@ -1,9 +1,6 @@
-# Fix My Resume - Hugging Face Edition
+# Fix My Resume 
 
 A Streamlit app to improve your resume bullets using a free Hugging Face model (Flan-T5).  
-- Supports multiple bullets  
-- Dynamic role input  
-- Fully free to run locally, no API key required
 
 ## Installation
 
